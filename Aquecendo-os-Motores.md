@@ -1,3 +1,11 @@
+Antes de começar a criar jogos incríveis, é necessário fazer o _setup_ do ambiente de desenvolvimento. Este setup inclui:
+* Download e instalação do _Unity Hub_
+* Criação de usuário na Unity
+* Instalação da versão desejada
+
+Estas tarefinhas são muito simples e feitas a partir do site da própria engine. Mas para não restar dúvidas, a seguir detalhamos um passo a passo! Vamos decolar?
+
+
 # Unity Hub
 O _Unity Hub_ é o responsável por gerenciar o acesso à engine. Ele permite que, no mesmo equipamento, possamos trabalhar com versões diferentes da engine. Isto é importante pois em alguns casos, podemos estar trabalhando em projetos que encontram-se em versões do diferentes da Unity.
 
